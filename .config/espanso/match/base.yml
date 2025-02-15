@@ -19,9 +19,13 @@ matches:
 
   - trigger: ";mail"
     replace: "REDACTED-mail"
+  
+  - trigger: ";bsmail"
+    replace: "REDACTED-bsmail"
 
   - trigger: ";phone"
     replace: "REDACTED-phone"
+
   - trigger: ";addr"
     replace: "REDACTED-addr"
   # And much more! For more information, visit the docs: https://espanso.org/docs/
